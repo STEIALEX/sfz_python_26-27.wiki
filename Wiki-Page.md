@@ -8,6 +8,8 @@
 
 #### Übungen
 
+#### Lösungen
+
 
 ## Oktober
 ### 02.10.2026
