@@ -15,7 +15,7 @@
 
 ## Oktober
 ### 02.10.2026
-Entfällt
+Cancelled
 ***
 ### 09.10.2026
 
