@@ -3,7 +3,7 @@
 ## September
 
 ### 25.09.2026
-Markdown: (url) https://docs.github.com/de/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+* Markdown: (url) https://docs.github.com/de/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 
 
 #### Übungen
