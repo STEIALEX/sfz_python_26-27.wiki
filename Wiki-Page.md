@@ -9,7 +9,7 @@
 
 #### Übungen
 
-> #### Lösungen
+#### Lösungen
 
 ***
 
@@ -27,7 +27,25 @@ Entfällt
 ***
 
 ### 16.10.2026
+
+#### Unterlagen
+
+#### Übungen
+
+#### Lösungen
+
+***
+
 ### 23.10.2026
+
+#### Unterlagen
+
+#### Übungen
+
+#### Lösungen
+
+***
+
 ### 30.10.2026
 
 ## November
