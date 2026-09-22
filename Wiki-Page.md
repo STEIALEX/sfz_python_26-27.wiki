@@ -3,7 +3,7 @@
 ## September
 
 ### 25.09.2026
-[Python_25.09.2026.pptx](https://github.com/user-attachments/files/32526389/Python_25.09.2026.pptx)
+
 
 #### Übungen
 
