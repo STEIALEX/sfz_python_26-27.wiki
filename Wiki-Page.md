@@ -6,6 +6,8 @@
 * Markdown: (url) https://docs.github.com/de/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 
 * Presentation: [Python_25.09.2026.pptx](https://github.com/user-attachments/files/32651154/Python_25.09.2026.pptx)
+* Presentation: [Python_25.09.2026.pdf](https://github.com/user-attachments/files/32652008/Python_25.09.2026.pdf)
+
 
 
 #### Documents
