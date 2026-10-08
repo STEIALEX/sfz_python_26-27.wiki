@@ -23,12 +23,15 @@
 Cancelled
 ***
 ### 09.10.2026
+* Mathematische Operationen Merkblatt: [01-12+-+Merkblatt+Mathematische+Operatoren.pdf](https://github.com/user-attachments/files/33211392/01-12%2B-%2BMerkblatt%2BMathematische%2BOperatoren.pdf)
+
 
 #### Documents
 
 #### Exercises
 
 #### Solutions
+
 
 ***
 
