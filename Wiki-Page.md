@@ -24,7 +24,7 @@ Cancelled
 ***
 ### 09.10.2026
 
-[Python_09.10.2026.pdf](https://github.com/user-attachments/files/33246797/Python_09.10.2026.pdf)
+Presentation: [Python_09.10.2026.pdf](https://github.com/user-attachments/files/33246797/Python_09.10.2026.pdf)
 
 
 #### Documents
