@@ -32,6 +32,9 @@ Cancelled
 
 #### Exercises
 
+* [Aufgabe - Strings.ipynb](https://github.com/user-attachments/files/33246249/Aufgabe.-.Strings.ipynb)
+
+
 #### Solutions
 
 
