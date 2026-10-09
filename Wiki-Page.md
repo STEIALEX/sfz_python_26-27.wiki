@@ -41,9 +41,9 @@ Presentation: [Python_09.10.2026.pdf](https://github.com/user-attachments/files/
 
 
 #### Solutions
-[Aufgabe - Strings (Loesung).ipynb](https://github.com/user-attachments/files/33254418/Aufgabe.-.Strings.Loesung.ipynb)
+* [Aufgabe - Strings (Loesung).ipynb](https://github.com/user-attachments/files/33254418/Aufgabe.-.Strings.Loesung.ipynb)
 
-[Aufgabe - Operatoren (Loesung).ipynb](https://github.com/user-attachments/files/33254439/Aufgabe.-.Operatoren.Loesung.ipynb)
+* [Aufgabe - Operatoren (Loesung).ipynb](https://github.com/user-attachments/files/33254439/Aufgabe.-.Operatoren.Loesung.ipynb)
 
 
 
