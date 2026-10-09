@@ -32,6 +32,8 @@ Cancelled
 
 #### Exercises
 
+* [Aufgabe - Operatoren.ipynb](https://github.com/user-attachments/files/33246436/Aufgabe.-.Operatoren.ipynb)
+
 * [Aufgabe - Strings.ipynb](https://github.com/user-attachments/files/33246249/Aufgabe.-.Strings.ipynb)
 
 
