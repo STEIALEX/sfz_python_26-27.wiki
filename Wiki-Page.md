@@ -24,6 +24,9 @@ Cancelled
 ***
 ### 09.10.2026
 
+[Python_09.10.2026.pdf](https://github.com/user-attachments/files/33246797/Python_09.10.2026.pdf)
+
+
 #### Documents
 
 * Mathematische Operationen Merkblatt: [01-12+-+Merkblatt+Mathematische+Operatoren.pdf](https://github.com/user-attachments/files/33211392/01-12%2B-%2BMerkblatt%2BMathematische%2BOperatoren.pdf)
