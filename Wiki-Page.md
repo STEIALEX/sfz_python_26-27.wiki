@@ -57,6 +57,9 @@ Presentation: [Python_09.10.2026.pdf](https://github.com/user-attachments/files/
 
 If/Else Statements:  [01-52+-+Merkblatt+if+-+elif+-+else.pdf](https://github.com/user-attachments/files/33505681/01-52%2B-%2BMerkblatt%2Bif%2B-%2Belif%2B-%2Belse.pdf)
 
+Variable: [01-55+-+Merkblatt+Variablen.pdf](https://github.com/user-attachments/files/33505805/01-55%2B-%2BMerkblatt%2BVariablen.pdf)
+
+
 #### Exercises
 
 #### Solutions
