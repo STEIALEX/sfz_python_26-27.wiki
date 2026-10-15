@@ -62,6 +62,9 @@ Variable: [01-55+-+Merkblatt+Variablen.pdf](https://github.com/user-attachments/
 
 #### Exercises
 
+if/else: [Aufgabe - If-Abfragen.ipynb](https://github.com/user-attachments/files/33506737/Aufgabe.-.If-Abfragen.ipynb)
+
+
 #### Solutions
 
 ***
