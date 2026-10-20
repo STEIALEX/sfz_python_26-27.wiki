@@ -70,6 +70,9 @@ if/else: [Aufgabe - If-Abfragen.ipynb](https://github.com/user-attachments/files
 
 #### Solutions
 
+[Aufgabe - If-Abfragen (Loesung).ipynb](https://github.com/user-attachments/files/33729005/Aufgabe.-.If-Abfragen.Loesung.ipynb)
+
+
 ***
 
 ### 23.10.2026
