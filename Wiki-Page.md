@@ -79,6 +79,9 @@ if/else: [Aufgabe - If-Abfragen.ipynb](https://github.com/user-attachments/files
 
 #### Documents
 
+[02-12+-+Merkblatt+Listen.pdf](https://github.com/user-attachments/files/33778872/02-12%2B-%2BMerkblatt%2BListen.pdf)
+
+
 #### Exercises
 
 #### Solutions
