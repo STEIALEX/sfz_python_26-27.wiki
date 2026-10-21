@@ -77,6 +77,9 @@ if/else: [Aufgabe - If-Abfragen.ipynb](https://github.com/user-attachments/files
 
 ### 23.10.2026
 
+Presentation: [Uploading Python_23.10.2026.pdf…]()
+
+
 #### Documents
 
 [02-12+-+Merkblatt+Listen.pdf](https://github.com/user-attachments/files/33778872/02-12%2B-%2BMerkblatt%2BListen.pdf)
