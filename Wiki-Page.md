@@ -84,6 +84,9 @@ if/else: [Aufgabe - If-Abfragen.ipynb](https://github.com/user-attachments/files
 
 #### Exercises
 
+[Aufgabe - Listen.ipynb](https://github.com/user-attachments/files/33778950/Aufgabe.-.Listen.ipynb)
+
+
 #### Solutions
 
 ***
