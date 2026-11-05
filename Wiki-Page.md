@@ -93,15 +93,43 @@ Presentation: [Python_23.10.2026.pdf](https://github.com/user-attachments/files/
 
 #### Solutions
 
+[Aufgabe - Listen (Loesung).ipynb](https://github.com/user-attachments/files/34414703/Aufgabe.-.Listen.Loesung.ipynb)
+
+
 ***
 
 ### 30.10.2026
+Cancelled
+
 
 ## November
 ### 06.11.2026
+#### Documents
+
+#### Exercises
+
+#### Solutions
+
 ### 13.11.2026
+#### Documents
+
+#### Exercises
+
+#### Solutions
+
 ### 20.11.2026
+#### Documents
+
+#### Exercises
+
+#### Solutions
+
 ### 27.11.2026
+#### Documents
+
+#### Exercises
+
+#### Solutions
 
 
 
