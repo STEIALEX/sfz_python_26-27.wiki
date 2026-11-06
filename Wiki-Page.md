@@ -104,9 +104,18 @@ Cancelled
 
 ## November
 ### 06.11.2026
+
+Presentation: [Python_06.11.2026.pdf](https://github.com/user-attachments/files/34477796/Python_06.11.2026.pdf)
+
+
 #### Documents
 
+Merkblatt Schleifen: [02-32+-+Merkblatt+Schleifen (1).pdf](https://github.com/user-attachments/files/34477729/02-32%2B-%2BMerkblatt%2BSchleifen.1.pdf)
+
 #### Exercises
+
+[Aufgabe - Listen und Schleifen.ipynb](https://github.com/user-attachments/files/34477755/Aufgabe.-.Listen.und.Schleifen.ipynb)
+
 
 #### Solutions
 
