@@ -125,6 +125,8 @@ Zur Aufgabe 5 : [Algorithmus "Sieb des Eratosthenes"](https://algorithmen-lernen
 
 ### 13.11.2026
 #### Documents
+[03-12+-+Merkblatt+Tupel (1).pdf](https://github.com/user-attachments/files/34763465/03-12%2B-%2BMerkblatt%2BTupel.1.pdf)
+
 
 #### Exercises
 
