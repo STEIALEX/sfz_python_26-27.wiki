@@ -120,6 +120,8 @@ Zur Aufgabe 5 : [Algorithmus "Sieb des Eratosthenes"](https://algorithmen-lernen
 
 
 #### Solutions
+[Aufgabe - Listen und Schleifen (Loesung).ipynb](https://github.com/user-attachments/files/34742824/Aufgabe.-.Listen.und.Schleifen.Loesung.ipynb)
+
 
 ### 13.11.2026
 #### Documents
