@@ -137,6 +137,8 @@ Presentation: [Python_13.11.2026.pdf](https://github.com/user-attachments/files/
 #### Exercises
 [Aufgabe Tupel.ipynb](https://github.com/user-attachments/files/34763683/Aufgabe.Tupel.ipynb)
 
+[Aufgabe Dict.ipynb](https://github.com/user-attachments/files/34767124/Aufgabe.Dict.ipynb)
+
 
 
 #### Solutions
