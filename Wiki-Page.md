@@ -129,9 +129,9 @@ Presentation: [Python_13.11.2026.pdf](https://github.com/user-attachments/files/
 
 
 #### Documents
-[03-12+-+Merkb
-[03-23+-+Merkblatt+Dictionaries.pdf](https://github.com/user-attachments/files/34766983/03-23%2B-%2BMerkblatt%2BDictionaries.pdf)
-latt+Tupel (1).pdf](https://github.com/user-attachments/files/34763465/03-12%2B-%2BMerkblatt%2BTupel.1.pdf)
+[03-23+-+Merkblatt+Dictionaries.pdf](https://github.com/user-attachments/files/34767015/03-23%2B-%2BMerkblatt%2BDictionaries.pdf)
+
+[03-12+-+Merkblatt+Tupel.pdf](https://github.com/user-attachments/files/34767019/03-12%2B-%2BMerkblatt%2BTupel.pdf)
 
 
 #### Exercises
