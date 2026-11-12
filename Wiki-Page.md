@@ -129,6 +129,9 @@ Zur Aufgabe 5 : [Algorithmus "Sieb des Eratosthenes"](https://algorithmen-lernen
 
 
 #### Exercises
+[Aufgabe Tupel.ipynb](https://github.com/user-attachments/files/34763683/Aufgabe.Tupel.ipynb)
+
+
 
 #### Solutions
 
