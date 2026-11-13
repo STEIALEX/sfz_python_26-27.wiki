@@ -124,7 +124,7 @@ Zur Aufgabe 5 : [Algorithmus "Sieb des Eratosthenes"](https://algorithmen-lernen
 
 
 ### 13.11.2026
-
+Python Bücher: https://www.rheinwerk-verlag.de/suche/?suchbegriff=python
 Presentation: [Python_13.11.2026.pdf](https://github.com/user-attachments/files/34766964/Python_13.11.2026.pdf)
 
 
