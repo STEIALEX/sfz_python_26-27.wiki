@@ -150,7 +150,17 @@ Presentation: [Python_13.11.2026.pdf](https://github.com/user-attachments/files/
 
 #### Documents
 
+[04-36+-+Merkblatt+Dateien.pdf](https://github.com/user-attachments/files/35042737/04-36%2B-%2BMerkblatt%2BDateien.pdf)
+
+
+[04-14+-+Merkblatt+Funktionen.pdf](https://github.com/user-attachments/files/35042762/04-14%2B-%2BMerkblatt%2BFunktionen.pdf)
+
+
+
 #### Exercises
+
+[faust.txt](https://github.com/user-attachments/files/35042578/faust.txt)
+
 
 #### Solutions
 
