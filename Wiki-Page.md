@@ -139,11 +139,13 @@ Presentation: [Python_13.11.2026.pdf](https://github.com/user-attachments/files/
 
 [Aufgabe Dict.ipynb](https://github.com/user-attachments/files/34767124/Aufgabe.Dict.ipynb)
 
-
-
 #### Solutions
+[Aufgabe Dict (Loesung).ipynb](https://github.com/user-attachments/files/35038157/Aufgabe.Dict.Loesung.ipynb)
+[Aufgabe Tupel (Loesung).ipynb](https://github.com/user-attachments/files/35038163/Aufgabe.Tupel.Loesung.ipynb)
+
 
 ### 20.11.2026
+
 #### Documents
 
 #### Exercises
