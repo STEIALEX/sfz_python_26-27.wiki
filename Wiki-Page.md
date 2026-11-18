@@ -148,6 +148,10 @@ Presentation: [Python_13.11.2026.pdf](https://github.com/user-attachments/files/
 
 ### 20.11.2026
 
+Presentation: 
+[Python_20.11.2026.pdf](https://github.com/user-attachments/files/35045199/Python_20.11.2026.pdf)
+
+
 #### Documents
 
 [04-36+-+Merkblatt+Dateien.pdf](https://github.com/user-attachments/files/35042737/04-36%2B-%2BMerkblatt%2BDateien.pdf)
