@@ -159,6 +159,11 @@ Presentation: [Python_13.11.2026.pdf](https://github.com/user-attachments/files/
 
 #### Exercises
 
+
+
+[Aufgabe Funktionen.ipynb](https://github.com/user-attachments/files/35043001/Aufgabe.Funktionen.ipynb)
+
+
 [faust.txt](https://github.com/user-attachments/files/35042578/faust.txt)
 
 
