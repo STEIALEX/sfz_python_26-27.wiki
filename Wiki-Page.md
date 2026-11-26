@@ -175,7 +175,12 @@ Presentation:
 #### Solutions
 
 ### 27.11.2026
+
 #### Documents
+
+[05-23+-+Merkblatt.pdf](https://github.com/user-attachments/files/35482416/05-23%2B-%2BMerkblatt.pdf)
+
+[Spam-Emails.zip](https://github.com/user-attachments/files/35480662/Spam-Emails.zip)
 
 #### Exercises
 
