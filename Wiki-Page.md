@@ -163,6 +163,7 @@ Presentation:
 
 #### Exercises
 
+[Aufgabe Funktionen (Loesung).ipynb](https://github.com/user-attachments/files/35472169/Aufgabe.Funktionen.Loesung.ipynb)
 
 
 [Aufgabe Funktionen.ipynb](https://github.com/user-attachments/files/35043001/Aufgabe.Funktionen.ipynb)
