@@ -176,6 +176,9 @@ Presentation:
 
 ### 27.11.2026
 
+Presentation: [Python_27.11.2026.pdf](https://github.com/user-attachments/files/35483446/Python_27.11.2026.pdf)
+
+
 #### Documents
 
 [05-23+-+Merkblatt.pdf](https://github.com/user-attachments/files/35482416/05-23%2B-%2BMerkblatt.pdf)
@@ -183,6 +186,10 @@ Presentation:
 [Spam-Emails.zip](https://github.com/user-attachments/files/35480662/Spam-Emails.zip)
 
 #### Exercises
+
+[Aufgabe Logfile.ipynb](https://github.com/user-attachments/files/35483400/Aufgabe.Logfile.ipynb)
+
+[syslog.txt](https://github.com/user-attachments/files/35482781/syslog.txt)
 
 #### Solutions
 
