@@ -192,7 +192,30 @@ Presentation: [Python_27.11.2026.pdf](https://github.com/user-attachments/files/
 [syslog.txt](https://github.com/user-attachments/files/35482781/syslog.txt)
 
 #### Solutions
+[Aufgabe Logfile (Loesung).ipynb](https://github.com/user-attachments/files/35752416/Aufgabe.Logfile.Loesung.ipynb)
+
+### 04.12.2026
+
+#### Documents
+
+#### Exercises
+
+#### Solutions
 
 
+### 11.12.2026
+
+#### Documents
+
+#### Exercises
+
+#### Solutions
 
 
+### 18.12.2026
+
+#### Documents
+
+#### Exercises
+
+#### Solutions
