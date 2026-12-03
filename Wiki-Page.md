@@ -196,6 +196,9 @@ Presentation: [Python_27.11.2026.pdf](https://github.com/user-attachments/files/
 
 ### 04.12.2026
 
+Presentation: 
+[Python_04.12.2026.pdf](https://github.com/user-attachments/files/35831203/Python_04.12.2026.pdf)
+
 #### Documents
 
 #### Exercises
