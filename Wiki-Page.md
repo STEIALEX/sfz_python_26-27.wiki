@@ -201,10 +201,15 @@ Presentation:
 
 #### Documents
 
+None
+
 #### Exercises
+
+None
 
 #### Solutions
 
+None
 
 ### 11.12.2026
 
