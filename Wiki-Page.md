@@ -201,7 +201,8 @@ Presentation:
 
 #### Documents
 
-None
+[Numpy](https://numpy.org/)
+[Matplotlip](https://numpy.org/)
 
 #### Exercises
 
