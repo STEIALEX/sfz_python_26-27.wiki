@@ -228,6 +228,9 @@ Cancelled
 
 #### Documents
 
+
+[GlobalLandTemperaturesByMajorCity.csv](https://github.com/user-attachments/files/36392791/GlobalLandTemperaturesByMajorCity.csv)
+
 #### Exercises
 
 #### Solutions
