@@ -226,6 +226,7 @@ Cancelled
 
 [09-20+-+Merkblatt+Pandas.pdf](https://github.com/user-attachments/files/36394326/09-20%2B-%2BMerkblatt%2BPandas.pdf)
 
+[Pandas](https://pandas.pydata.org/docs/)
 
 #### Exercises
 
