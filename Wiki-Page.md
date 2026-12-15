@@ -229,8 +229,12 @@ Cancelled
 #### Documents
 
 
-[GlobalLandTemperaturesByMajorCity.csv](https://github.com/user-attachments/files/36392791/GlobalLandTemperaturesByMajorCity.csv)
+[09-19+-+Merkblatt+CSV.pdf](https://github.com/user-attachments/files/36394324/09-19%2B-%2BMerkblatt%2BCSV.pdf)
+[09-20+-+Merkblatt+Pandas.pdf](https://github.com/user-attachments/files/36394326/09-20%2B-%2BMerkblatt%2BPandas.pdf)
+
 
 #### Exercises
+
+[GlobalLandTemperaturesByMajorCity.csv](https://github.com/user-attachments/files/36392791/GlobalLandTemperaturesByMajorCity.csv)
 
 #### Solutions
