@@ -203,7 +203,7 @@ Presentation:
 
 [Numpy](https://numpy.org/)
 
-[Matplotlip](https://numpy.org/)
+[Matplotlip](https://matplotlib.org/)
 
 #### Exercises
 
