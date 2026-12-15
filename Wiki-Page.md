@@ -215,6 +215,8 @@ None
 
 ### 11.12.2026
 
+Cancelled
+
 #### Documents
 
 #### Exercises
