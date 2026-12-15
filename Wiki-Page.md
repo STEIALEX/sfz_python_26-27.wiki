@@ -217,12 +217,6 @@ None
 
 Cancelled
 
-#### Documents
-
-#### Exercises
-
-#### Solutions
-
 
 ### 18.12.2026
 
@@ -230,6 +224,7 @@ Cancelled
 
 
 [09-19+-+Merkblatt+CSV.pdf](https://github.com/user-attachments/files/36394324/09-19%2B-%2BMerkblatt%2BCSV.pdf)
+
 [09-20+-+Merkblatt+Pandas.pdf](https://github.com/user-attachments/files/36394326/09-20%2B-%2BMerkblatt%2BPandas.pdf)
 
 
