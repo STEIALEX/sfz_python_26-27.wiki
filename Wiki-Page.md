@@ -207,11 +207,11 @@ Presentation:
 
 #### Exercises
 
-None
+---
 
 #### Solutions
 
-None
+---
 
 ### 11.12.2026
 
@@ -221,7 +221,6 @@ Cancelled
 ### 18.12.2026
 
 #### Documents
-
 
 [09-19+-+Merkblatt+CSV.pdf](https://github.com/user-attachments/files/36394324/09-19%2B-%2BMerkblatt%2BCSV.pdf)
 
