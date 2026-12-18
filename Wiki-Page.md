@@ -220,7 +220,8 @@ Cancelled
 
 ### 18.12.2026
 
-Presentation: [Python_18.12.2026.pdf](https://github.com/user-attachments/files/36545781/Python_18.12.2026.pdf)
+Presentation: 
+[Python_18.12.2026.pdf](https://github.com/user-attachments/files/36545781/Python_18.12.2026.pdf)
 
 
 #### Documents
