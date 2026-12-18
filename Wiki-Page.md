@@ -232,4 +232,9 @@ Cancelled
 
 [GlobalLandTemperaturesByMajorCity.csv](https://github.com/user-attachments/files/36392791/GlobalLandTemperaturesByMajorCity.csv)
 
+[eine_Zeile.csv](https://github.com/user-attachments/files/36545375/eine_Zeile.csv)
+
+[Aufgabe reay_csv.ipynb](https://github.com/user-attachments/files/36545385/Aufgabe.reay_csv.ipynb)
+
+
 #### Solutions
