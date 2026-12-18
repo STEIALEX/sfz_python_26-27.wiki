@@ -220,6 +220,9 @@ Cancelled
 
 ### 18.12.2026
 
+Presentation: [Python_18.12.2026.pdf](https://github.com/user-attachments/files/36545781/Python_18.12.2026.pdf)
+
+
 #### Documents
 
 [09-19+-+Merkblatt+CSV.pdf](https://github.com/user-attachments/files/36394324/09-19%2B-%2BMerkblatt%2BCSV.pdf)
@@ -233,6 +236,7 @@ Cancelled
 [GlobalLandTemperaturesByMajorCity.csv](https://github.com/user-attachments/files/36392791/GlobalLandTemperaturesByMajorCity.csv)
 
 [eine_Zeile.csv](https://github.com/user-attachments/files/36545375/eine_Zeile.csv)
+
 
 [Aufgabe read_csv.ipynb](https://github.com/user-attachments/files/36545385/Aufgabe.reay_csv.ipynb)
 
